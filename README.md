@@ -4,6 +4,8 @@ Page web qui montre l'évolution du prix du gazole, du SP95-E10 et du SP98 dans 
 
 La page est publiée sur GitHub Pages : https://planification-ecologique.github.io/evol-prix-carburants/
 
+Elle n'est pas destinée à l'indexation par les moteurs de recherche (`noindex, nofollow` dans `site/index.html`, et `site/robots.txt` qui interdit l'exploration).
+
 - Carburants : gazole, SP95-E10, SP98, côte à côte dans le graphique et les tableaux (une courbe et une colonne par carburant). La carte montre un carburant à la fois (petit sélecteur sur la carte, gazole par défaut). Chacun est calculé séparément, avec les mêmes règles.
 - Période : date de début et date de fin libres depuis le 1er janvier 2025 (par défaut les 7 derniers jours), avec des raccourcis 48 h, 7 jours, 3 mois. Points horaires sur les 3 derniers jours, journaliers sinon.
 - Échelles : France, région, département, station (cliquables sur la carte).
